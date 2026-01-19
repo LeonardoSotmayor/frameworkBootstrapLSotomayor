@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplos de Código</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Guía HTML5</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="semantica.html">Semántica</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="ejemplos.html">Ejemplos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="comparativa.html">Comparativa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Autoevaluación</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Ejemplos</li>
+            </ol>
+        </nav>
+
+        <header class="mb-4">
+            <h1>Banco de Ejemplos de Código</h1>
+            <p class="lead">Plantillas de código para copiar y pegar.</p>
+        </header>
+
+        <main>
+            <section class="card mb-5 shadow-sm">
+                <div class="card-header bg-dark text-white">
+                    Ejemplo 1: Estructura de un Artículo de Blog
+                </div>
+                <div class="card-body">
+                    <p class="card-text">Este código muestra cómo anidar correctamente un <code>header</code> y un <code>footer</code> dentro de un <code>article</code>.</p>
+                    
+                    <div class="bg-light p-3 rounded border font-monospace">
+<pre class="mb-0 text-dark">
+&lt;article&gt;
+  &lt;header&gt;
+    &lt;h2&gt;Título del Post&lt;/h2&gt;
+    &lt;p&gt;Publicado el: &lt;time datetime="2023-10-25"&gt;25 Oct&lt;/time&gt;&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;p&gt;Este es el contenido del artículo. Aquí explicamos el tema...&lt;/p&gt;
+  &lt;p&gt;Más detalles interesantes aquí...&lt;/p&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;Etiquetas: &lt;a href="#"&gt;HTML&lt;/a&gt;, &lt;a href="#"&gt;Web&lt;/a&gt;&lt;/p&gt;
+  &lt;/footer&gt;
+&lt;/article&gt;
+</pre>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card mb-5 shadow-sm">
+                <div class="card-header bg-dark text-white">
+                    Ejemplo 2: Formulario de Contacto Accesible
+                </div>
+                <div class="card-body">
+                    <p class="card-text">Observa el uso de la etiqueta <code>label</code> vinculada al <code>input</code> mediante el atributo <code>for</code> e <code>id</code>.</p>
+                    
+                    <div class="bg-light p-3 rounded border font-monospace">
+<pre class="mb-0 text-dark">
+&lt;form action="/enviar" method="POST"&gt;
+  &lt;div class="mb-3"&gt;
+    &lt;label for="nombre" class="form-label"&gt;Nombre Completo:&lt;/label&gt;
+    &lt;input type="text" id="nombre" name="nombre" class="form-control" required&gt;
+  &lt;/div&gt;
+  
+  &lt;div class="mb-3"&gt;
+    &lt;label for="email" class="form-label"&gt;Correo Electrónico:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" class="form-control" placeholder="ejemplo@correo.com"&gt;
+  &lt;/div&gt;
+
+  &lt;button type="submit" class="btn btn-primary"&gt;Enviar Datos&lt;/button&gt;
+&lt;/form&gt;
+</pre>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center py-4 text-muted border-top">
+            <p>Recursos para desarrolladores</p>
+        </footer>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

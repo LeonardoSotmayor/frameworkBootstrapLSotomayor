@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semántica HTML5</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Guía HTML5</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="semantica.html">Semántica</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ejemplos.html">Ejemplos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="comparativa.html">Comparativa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Autoevaluación</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Semántica</li>
+            </ol>
+        </nav>
+
+        <header class="mb-5 text-center">
+            <h1 class="display-6 fw-bold">Estructura Semántica en HTML5</h1>
+        </header>
+
+        <main>
+            <section class="mb-5">
+                <h2 class="h4 mb-3 border-bottom pb-2">¿Por qué es importante?</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-primary">
+                            <div class="card-body text-center">
+                                <h5 class="card-title text-primary">SEO (Posicionamiento)</h5>
+                                <p class="card-text">Google entiende mejor tu contenido.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-success">
+                            <div class="card-body text-center">
+                                <h5 class="card-title text-success">Accesibilidad</h5>
+                                <p class="card-text">Los lectores de pantalla para ciegos pueden navegar mejor.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-info">
+                            <div class="card-body text-center">
+                                <h5 class="card-title text-info">Mantenimiento</h5>
+                                <p class="card-text">Es más fácil leer el código para otros programadores.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="h4 mb-4">Diccionario de Etiquetas Estructurales</h2>
+                <div class="accordion" id="accordionSemantica">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                <strong>&lt;header&gt;</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionSemantica">
+                            <div class="accordion-body">
+                                Representa un grupo de ayudas introductorias o de navegación. Puede contener encabezados, logotipos y formularios de búsqueda.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                <strong>&lt;nav&gt;</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionSemantica">
+                            <div class="accordion-body">
+                                Sección de la página que contiene enlaces de navegación a otras páginas o a partes dentro de la misma página.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                                <strong>&lt;main&gt;</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionSemantica">
+                            <div class="accordion-body">
+                                Especifica el contenido principal y único del documento. No debe haber más de uno visible por página.
+                            </div>
+                        </div>
+                    </div>
+                     <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingFour">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour">
+                                <strong>&lt;article&gt;</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionSemantica">
+                            <div class="accordion-body">
+                                Contenido independiente y autónomo. Un artículo debería tener sentido por sí mismo, como una noticia o un post de blog.
+                            </div>
+                        </div>
+                    </div>
+                     <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingFive">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive">
+                                <strong>&lt;section&gt;</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionSemantica">
+                            <div class="accordion-body">
+                                Representa una agrupación temática de contenido, generalmente con un encabezado.
+                            </div>
+                        </div>
+                    </div>
+                     <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingSix">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix">
+                                <strong>&lt;aside&gt;</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionSemantica">
+                            <div class="accordion-body">
+                                Contenido relacionado tangencialmente con el contenido que lo rodea (como barras laterales o publicidad).
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingSeven">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven">
+                                <strong>&lt;footer&gt;</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseSeven" class="accordion-collapse collapse" data-bs-parent="#accordionSemantica">
+                            <div class="accordion-body">
+                                El pie de página. Suele contener derechos de autor, enlaces a términos de uso y contacto.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center py-4 mt-5 text-muted border-top">
+            <p>Guía de Semántica - Módulo 2</p>
+        </footer>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

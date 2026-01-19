@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Evaluación</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Guía HTML5</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="semantica.html">Semántica</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ejemplos.html">Ejemplos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="comparativa.html">Comparativa</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contacto.html">Autoevaluación</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="text-center mb-5">
+            <h1>Zona de Pruebas y Contacto</h1>
+            <p class="text-muted">Valida tus conocimientos y envíanos tus dudas.</p>
+        </header>
+        
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Contacto</li>
+            </ol>
+        </nav>
+
+        <main>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <section class="card shadow-sm">
+                        <div class="card-body p-4">
+                            <h2 class="h4 mb-4 text-primary">Cuestionario de Autoevaluación</h2>
+                            <p class="small text-muted mb-4">Los campos marcados con asterisco (*) son obligatorios.</p>
+
+                            <form action="#" method="GET">
+                                <fieldset class="mb-4">
+                                    <legend class="h5 border-bottom pb-2 mb-3">Datos del Estudiante</legend>
+                                    
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="nombre" class="form-label">Nombre Completo: *</label>
+                                            <input type="text" class="form-control" id="nombre" name="nombre" required placeholder="Ingresa tu nombre">
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label for="email" class="form-label">Correo Institucional: *</label>
+                                            <input type="email" class="form-control" id="email" name="email" required placeholder="alumno@escuela.edu">
+                                        </div>
+                                    </div>
+                                </fieldset>
+
+                                <fieldset class="mb-4">
+                                    <legend class="h5 border-bottom pb-2 mb-3">Prueba de Conocimiento</legend>
+                                    
+                                    <div class="mb-3">
+                                        <p class="fw-bold mb-2">1. ¿Qué etiqueta usarías para el título principal?</p>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" id="p1a" name="pregunta1" value="h1">
+                                            <label class="form-check-label" for="p1a">&lt;h1&gt;</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" id="p1b" name="pregunta1" value="head">
+                                            <label class="form-check-label" for="p1b">&lt;head&gt;</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" id="p1c" name="pregunta1" value="title">
+                                            <label class="form-check-label" for="p1c">&lt;title&gt;</label>
+                                        </div>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <p class="fw-bold mb-2">2. Selecciona las etiquetas que ya conoces:</p>
+                                        <div class="btn-group" role="group">
+                                            <input type="checkbox" class="btn-check" id="chk1" name="conocimientos" value="nav" autocomplete="off">
+                                            <label class="btn btn-outline-secondary" for="chk1">&lt;nav&gt;</label>
+
+                                            <input type="checkbox" class="btn-check" id="chk2" name="conocimientos" value="section" autocomplete="off">
+                                            <label class="btn btn-outline-secondary" for="chk2">&lt;section&gt;</label>
+
+                                            <input type="checkbox" class="btn-check" id="chk3" name="conocimientos" value="div" autocomplete="off">
+                                            <label class="btn btn-outline-secondary" for="chk3">&lt;div&gt;</label>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-floating mt-4">
+                                        <textarea class="form-control" id="reflexion" name="reflexion" style="height: 100px" placeholder="Escribe aquí"></textarea>
+                                        <label for="reflexion">3. Reflexión Personal</label>
+                                    </div>
+                                </fieldset>
+
+                                <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                                    <button type="reset" class="btn btn-light me-md-2">Borrar Formulario</button>
+                                    <button type="submit" class="btn btn-primary px-5">Enviar Respuestas</button>
+                                </div>
+                            </form>
+                        </div>
+                    </section>
+                    
+                    <section class="alert alert-info mt-4" role="alert">
+                        <strong>Estado de la Validación:</strong> Este formulario utiliza validación nativa de HTML5 estilizada.
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <footer class="text-center py-4 mt-5 text-muted border-top">
+            <p>Gracias por completar la evaluación.</p>
+        </footer>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
